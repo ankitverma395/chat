@@ -8,7 +8,7 @@ export default defineConfig({
     port: 3000,
     proxy: {
       '/socket.io': {
-        target: 'http://localhost:5000',
+        target: 'https://chat-1-n4n0.onrender.com',
         ws: true
       }
     }
